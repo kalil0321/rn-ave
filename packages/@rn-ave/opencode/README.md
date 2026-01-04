@@ -20,14 +20,14 @@ npx @rn-ave/opencode
 
 | Flag | Description | Default |
 |------|-------------|---------|
-| `--model` | Specify the AI model to use | `google/gemini-3-flash` |
+| `--model` | Specify the AI model to use | `opencode/grok-code` |
 | `--port` | The port for this bridge server | `4569` |
 | `--project` | The project root path | `process.cwd()` |
 
 ### Example
 
 ```bash
-npx @rn-ave/opencode --model anthropic/claude-3-5-sonnet-20241022
+npx @rn-ave/opencode --model google/gemini-3-flash
 ```
 
 ## How it works

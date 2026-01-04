@@ -1,6 +1,6 @@
 {
   "name": "@rn-ave/core",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "React Native Agent Visual Edit - core library for visual component selection and AI agent integration",
   "publishConfig": {
     "access": "public"

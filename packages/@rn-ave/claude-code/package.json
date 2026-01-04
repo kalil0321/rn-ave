@@ -2,6 +2,9 @@
   "name": "@rn-ave/claude-code",
   "version": "1.0.0",
   "description": "Claude Code agent server for rn-ave",
+  "publishConfig": {
+    "access": "public"
+  },
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "bin": {
@@ -18,7 +21,9 @@
   "keywords": [
     "rn-ave",
     "claude-code",
-    "react-native"
+    "react-native",
+    "ai-agent",
+    "visual-edit"
   ],
   "license": "MIT",
   "dependencies": {

@@ -1,0 +1,34 @@
+<svg width="1280" height="640" viewBox="0 0 1280 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#60A5FA"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="640" fill="url(#bgGrad)"/>
+
+  <!-- Main content centered -->
+  <g transform="translate(640, 320)">
+    <!-- rn-ave text -->
+    <text x="0" y="-20" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Monaco, Consolas, monospace" 
+          font-size="96" font-weight="600" fill="white" text-anchor="middle" letter-spacing="-2">
+      rn-ave
+    </text>
+    
+    <!-- Tagline -->
+    <text x="0" y="50" font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" 
+          font-size="24" fill="#94A3B8" text-anchor="middle" letter-spacing="1">
+      React Native Agent Visual Edit
+    </text>
+
+    <!-- Accent line -->
+    <rect x="-100" y="80" width="200" height="3" rx="1.5" fill="url(#accentGrad)"/>
+  </g>
+</svg>

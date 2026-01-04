@@ -1,6 +1,6 @@
 {
   "name": "@rn-ave/opencode",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "OpenCode agent server for rn-ave",
   "publishConfig": {
     "access": "public"
@@ -11,6 +11,10 @@
   "bin": {
     "rn-ave-opencode": "dist/server.js"
   },
+  "files": [
+    "dist",
+    "README.md"
+  ],
   "scripts": {
     "build": "tsc",
     "dev": "tsx src/server.ts",

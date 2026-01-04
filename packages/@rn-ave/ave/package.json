@@ -1,0 +1,32 @@
+{
+  "name": "@rn-ave/ave",
+  "version": "0.1.0",
+  "description": "React Native Agent Visual Edit - Complete package with all dependencies",
+  "publishConfig": {
+    "access": "public"
+  },
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "README.md"
+  ],
+  "keywords": [
+    "react-native",
+    "ai-agent",
+    "visual-edit",
+    "claude-code",
+    "opencode",
+    "cursor",
+    "rn-ave"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@rn-ave/core": "^0.1.1",
+    "@rn-ave/babel-plugin": "^0.1.0",
+    "@rn-ave/metro-plugin": "^0.1.0"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-native": ">=0.60.0"
+  }
+}

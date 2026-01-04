@@ -43,7 +43,7 @@ const sseClients = new Set<SSEClient>();
 
 // Parse command line arguments
 const args = process.argv.slice(2);
-let selectedModel = "google/gemini-3-flash";
+let selectedModel = "opencode/grok-code";
 let projectRoot = process.cwd();
 
 for (let i = 0; i < args.length; i++) {
