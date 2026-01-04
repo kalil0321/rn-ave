@@ -1,0 +1,41 @@
+{
+  "name": "rn-ave",
+  "version": "1.0.0",
+  "private": false,
+  "description": "React Native Agent Visual Edit - Tap components to edit them with AI coding agents",
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "lint": "turbo run lint",
+    "test": "turbo run test"
+  },
+  "keywords": [
+    "react-native",
+    "inspect",
+    "debugging",
+    "ai-agent",
+    "agent-visual-edit",
+    "cursor",
+    "claude-code",
+    "opencode"
+  ],
+  "author": "kalil0321",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/react": "^18.0.0",
+    "@types/react-native": "^0.72.0",
+    "turbo": "^2.0.0",
+    "typescript": "^5.0.0"
+  },
+  "packageManager": "npm@10.8.2",
+  "workspaces": [
+    "packages/*",
+    "packages/@rn-ave/*",
+    "examples/*"
+  ],
+  "dependencies": {
+    "@urql/core": "^5.2.0",
+    "@urql/exchange-retry": "^1.3.2"
+  }
+}

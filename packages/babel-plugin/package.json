@@ -1,0 +1,37 @@
+{
+  "name": "@rn-ave/babel-plugin",
+  "version": "0.1.0",
+  "description": "Babel plugin for rn-ave to inject source locations",
+  "publishConfig": {
+    "access": "public"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "keywords": [
+    "babel-plugin",
+    "react-native",
+    "rn-ave",
+    "visual-edit"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@babel/helper-plugin-utils": "^7.24.0",
+    "@babel/types": "^7.24.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.24.0",
+    "@types/babel__core": "^7.20.0",
+    "@types/babel__helper-plugin-utils": "^7.10.0",
+    "typescript": "^5.0.0"
+  },
+  "peerDependencies": {
+    "@babel/core": "^7.0.0"
+  }
+}

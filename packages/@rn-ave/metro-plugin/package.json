@@ -1,0 +1,25 @@
+{
+  "name": "@rn-ave/metro-plugin",
+  "version": "0.1.0",
+  "description": "Metro plugin for rn-ave - enables 'Open in Cursor' functionality",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist",
+    "dev": "tsc --watch"
+  },
+  "keywords": ["react-native", "metro", "ave", "visual-edit", "cursor", "open-in-editor"],
+  "license": "MIT",
+  "dependencies": {
+    "launch-editor": "^2.9.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}

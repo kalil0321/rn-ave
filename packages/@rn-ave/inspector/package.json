@@ -1,0 +1,28 @@
+{
+  "name": "@rn-ave/inspector",
+  "version": "0.1.0",
+  "description": "Legacy wrapper for rn-ave",
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist",
+    "dev": "tsc --watch"
+  },
+  "keywords": [
+    "react-native",
+    "ave",
+    "visual-edit"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "react": ">=17.0.0",
+    "react-native": ">=0.68.0"
+  },
+  "dependencies": {
+    "@rn-ave/core": "file:../../core",
+    "@rn-ave/metro-plugin": "file:../metro-plugin"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "typescript": "^5.0.0"
+  }
+}
