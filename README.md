@@ -1,10 +1,18 @@
-# rn-ave 🚀
+<div align="center">
+  <img src="./assets/banner.svg" alt="rn-ave banner" width="100%" />
+</div>
+
+# rn-ave
 
 > **React Native Agent Visual Edit** - Tap any component and let AI edit it for you.
 
 `rn-ave` bridges your React Native app with AI coding agents. Select a component visually, describe changes, and watch AI modify your code automatically.
 
-## ⚠️ Important Notice
+<div align="center">
+  <img src="./assets/rn-ave.gif" alt="rn-ave demo" width="80%" />
+</div>
+
+## Important Notice
 
 **🚧 EXPERIMENTAL - DEVELOPMENT ONLY**
 
@@ -121,4 +129,4 @@ npx @rn-ave/claude-code
 
 ## 📄 License
 
-MIT © [kalil0321](https://github.com/kalil0321)
+MIT
